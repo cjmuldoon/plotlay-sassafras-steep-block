@@ -1,0 +1,83 @@
+{
+ "first": {
+  "total": 59331,
+  "groups": {
+   "excavation": 5350,
+   "fill": 10608,
+   "walls": 17341,
+   "foundations": 0,
+   "floor": 26032
+  },
+  "place": {
+   "x": -25.00000000002206,
+   "y": -2.2830449926120892e-10,
+   "rot": 296
+  },
+  "fall": 4.38,
+  "facade": "WSW 244",
+  "cut": 276,
+  "fill": 276,
+  "max_cut": 3,
+  "max_fill": 2.3,
+  "walls_m": 19.7,
+  "wall_tallest": 2.7,
+  "level": 485.11,
+  "ground": 485.58
+ },
+ "best": {
+  "total": 39717,
+  "groups": {
+   "excavation": 4215,
+   "fill": 9470,
+   "walls": 0,
+   "foundations": 0,
+   "floor": 26032
+  },
+  "place": {
+   "x": -3.830000000443313,
+   "y": -26.84999999961356,
+   "rot": 270
+  },
+  "fall": 2.96,
+  "facade": "W 270",
+  "cut": 217,
+  "fill": 217,
+  "max_cut": 1.9,
+  "max_fill": 1.9,
+  "walls_m": 0,
+  "wall_tallest": 0,
+  "level": 480.46,
+  "ground": 480.52
+ },
+ "worst": {
+  "total": 182510,
+  "groups": {
+   "excavation": 18532,
+   "fill": 32231,
+   "walls": 105716,
+   "foundations": 0,
+   "floor": 26032
+  },
+  "place": {
+   "x": -34.1200000000986,
+   "y": 30.16999999977785,
+   "rot": 30
+  },
+  "fall": 8.11,
+  "facade": "SSE 150",
+  "cut": 955,
+  "fill": 1031,
+  "max_cut": 5.4,
+  "max_fill": 3.7,
+  "walls_m": 37.3,
+  "wall_tallest": 4.6,
+  "level": 481.94,
+  "ground": 483.4
+ },
+ "cost_field": {
+  "min": 39825,
+  "max": 180448,
+  "n": 94,
+  "places": 864
+ }
+}
